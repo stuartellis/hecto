@@ -1,0 +1,21 @@
+---
+version: "3.38"
+
+set: [pipefail]
+
+tasks:
+  default:
+    cmds:
+      - task: list
+
+  list:
+    desc: List tasks
+    cmd: "{{.TASK_EXE}} --list"
+
+  prefect:gl:
+    desc: Run GitLab flows
+    cmd: ".venv/bin/python ./workflows/gitlab_flow.py"
+
+  prefect:server:
+    desc: Run Prefect server
+    cmd: "poetry run prefect server start"

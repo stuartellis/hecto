@@ -1,0 +1,22 @@
+[project]
+name = "hecto"
+version = "0.1.0"
+description = "Prefect workflows for GitLab"
+authors = [
+    {name = "Stuart Ellis",email = "stuart@stuartellis.name"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = "<3.15,>=3.10"
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.14.9,<0.15.0)"
+]
+runner = [
+    "prefect (>=3.6.6,<4.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
